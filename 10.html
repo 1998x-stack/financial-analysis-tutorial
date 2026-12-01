@@ -239,7 +239,7 @@
 
         <p>其中<strong>g</strong>是永续增长率。这里有一个关键原则：g不能超过宏观经济的长期增长速度。如果名义GDP增速是5%，你假设一家公司永续增长6%，那就意味着它最终会吃掉整个经济体——这在数学上不可能。合理的g通常取2-4%（中国市场中长期名义GDP增速的大致范围）。</p>
 
-        <p>以下是用Python实现DCF模型并进行敏感性分析的示例：</p>
+        <p>以下是用Python实现DCF模型并进行敏感性分析的示例（输入数据为虚构的教学示意）：</p>
 
         <pre><code>import numpy as np
 import pandas as pd
@@ -269,7 +269,7 @@ def dcf_two_stage(fcf_list, wacc, terminal_growth, debt, cash):
 
     return equity_value, enterprise_value, pv_fcf, pv_terminal
 
-# 示例：假设某公司未来5年FCF预测（单位：亿元）
+# 教学示意：虚构的5年FCF预测与假设参数，不对应任何真实公司（单位：亿元）
 fcf_projections = [10, 11.5, 13.2, 15.0, 17.0]
 wacc = 0.10        # 10%
 terminal_growth = 0.03  # 3%
