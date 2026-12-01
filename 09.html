@@ -50,7 +50,7 @@
 
         <p>大家好，我是你们的讲师。上一章我们通过DuPont分析深挖了ROE——理解了"这家公司赚钱的能力和来源"。但一个更棘手的问题紧接着就来了：<strong>既然这家公司能赚钱，它值多少钱？</strong></p>
 
-        <p>这可能是整个金融分析领域中<strong>最核心、也最令人头疼</strong>的问题。茅台股票300块的时候有人喊贵，2000块的时候还有人追高；特斯拉烧钱烧了十年，市值却一度超过所有传统车企的总和；2020年疫情最严重的时候美股反而飙出了新高……所有这一切的背后，都是"估值"在发挥作用——更准确地说，是市场参与者对"价值"的判断在博弈。</p>
+        <p>这可能是整个金融分析领域中<strong>最核心、也最令人头疼</strong>的问题。设想这样一个常见情形（教学示意）：同一只股票，价格在低位时被普遍认为"贵"，价格翻了几倍之后反而被追高；一家长期亏损、自由现金流为负的公司，市值却能超过整个行业的加总；市场在坏消息密集的时候反而创出新高……所有这一切的背后，都是"估值"在发挥作用——更准确地说，是市场参与者对"价值"的判断在博弈。</p>
 
         <p>这一章是估值方法的"导航图"。在进入具体的DCF、PE/PB等估值技术之前，我们需要先回答几个更根本的问题：<strong>什么是价值？市场价格等于内在价值吗？面对不同的公司和行业，我应该选择哪种估值方法？</strong>只有理清了这些问题，具体的计算才不会迷失方向。</p>
 
@@ -73,7 +73,7 @@
         <p>故事的精髓在于：<strong>市场先生是为你服务的，而不是来指导你的。</strong>当他出价低的时候，你有机会买入；当他出价高的时候，你有机会卖出。但你不应该因为他在报低价就认为公司真的只值那个价，也不应该因为他报高价就得意忘形。</p>
 
         <div class="highlight">
-            <strong>核心洞见：</strong>这个寓言揭示了一个深刻的道理——<strong>市场是情绪的放大器，不是真理的裁判</strong>。在A股市场，这个现象尤其明显。2021年核心资产泡沫时期，茅台PE一度高达70倍，市场以当时的股价"投票"说茅台值3万亿；仅仅一年之后又跌到1.6万亿（市值与PE为公开行情与财报数据的粗略口径，未在本仓重算）。公司的基本面真的在一年内腰斩了吗？并没有。改变的是市场的情绪。
+            <strong>核心洞见：</strong>这个寓言揭示了一个深刻的道理——<strong>市场是情绪的放大器，不是真理的裁判</strong>。这种修正在 A 股市场尤其明显。设想一个典型情景（教学示意）：在核心资产被集中看好的年份，某消费龙头的预期估值被推到远高于其历史中枢的水平，市场以当时的股价“投票”认为它值得更高的市值；仅仅一年多之后，估值水平又回到了低得多的区间。这家公司的产品、渠道和品牌真的在一两年内发生了对应的改变吗？未必。真正大幅变动的是市场对未来增长的预期和风险偏好。
         </div>
 
         <h3>安全边际</h3>
@@ -86,7 +86,7 @@
             <li><strong>心理缓冲</strong>——市场短期内的非理性波动可能让股价继续下跌。有足够的安全边际意味着你更有可能"拿得住"，不会在底部割肉。</li>
         </ul>
 
-        <p>实践中，安全边际的设定取决于你对公司确定性的判断：对确定性高的公司（如茅台这样的品牌消费品），安全边际可以小一些（如10-15%）；对成长早期的公司或周期股，安全边际需要足够大（如30-50%甚至更高）。</p>
+        <p>实践中，安全边际的设定取决于你对公司确定性的判断：对确定性高的公司（如品牌壁垒深厚、现金流稳定的消费类企业），安全边际可以小一些（如10-15%）；对成长早期的公司或周期股，安全边际需要足够大（如30-50%甚至更高）。以上区间为教学示意，不是行业统一标准。</p>
 
         <div class="math-equation" role="group" aria-label="内在价值与安全边际公式">
             <div class="math-scroll" data-math-scroll tabindex="0" role="region" aria-label="内在价值DCF 与安全边际公式，可横向滚动">
@@ -109,7 +109,7 @@
 
         <div class="widget">
             <div class="controls" id="mos-controls" role="group" aria-label="选择公司类型">
-                <button type="button" data-case="steady" aria-pressed="true">高确定性（茅台类）</button>
+                <button type="button" data-case="steady" aria-pressed="true">高确定性（品牌消费类）</button>
                 <button type="button" data-case="normal" aria-pressed="false">一般公司</button>
                 <button type="button" data-case="cyclical" aria-pressed="false">周期 / 早期公司</button>
             </div>
@@ -297,7 +297,7 @@ for code, name in zip(codes, names):
 
         <section class="references" aria-labelledby="refs-h3">
             <h2 id="refs-h3">参考资料与数据说明</h2>
-            <p class="note">本页茅台 2021 年 PE 约 70 倍、市值从约 3 万亿跌至约 1.6 万亿为公开行情的概数；安全边际与估值方法选择示例均为教学示意。</p>
+            <p class="note">本页未引用具体公司的市值或估值倍数；“市场先生”、安全边际区间示例、估值方法选择表与可交互安全边际演示均为教学示意，不是对任何真实标的的估值结论。</p>
             <ol>
                 <li>Benjamin Graham《The Intelligent Investor》中“市场先生”与“安全边际”的论述。</li>
                 <li>Benjamin Graham & David Dodd《Security Analysis》。</li>
@@ -318,7 +318,7 @@ for code, name in zip(codes, names):
 (function () {
     var intrinsic = 100;
     var cases = {
-        steady:   { label: '高确定性（茅台类）', margin: 0.15 },
+        steady:   { label: '高确定性（品牌消费类）', margin: 0.15 },
         normal:   { label: '一般公司',           margin: 0.25 },
         cyclical: { label: '周期 / 早期公司',     margin: 0.40 }
     };
